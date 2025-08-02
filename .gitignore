@@ -1,0 +1,15 @@
+# Python build artifacts
+my-chatbot-backend/
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+
+# Final project output
+gemini-chatbot-pro/
+
+# Log files
+*.log
+build/
+dist/

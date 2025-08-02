@@ -1,0 +1,11 @@
+2025-08-02 08:45:13,149 - INFO - Old project folders found. Deleting them.
+2025-08-02 08:45:13,153 - INFO - Old folders deleted.
+2025-08-02 08:45:13,154 - INFO - Running command: `/home/jules/.pyenv/versions/3.12.11/bin/python3 -m venv venv`
+2025-08-02 08:45:18,828 - INFO - Command finished successfully.
+2025-08-02 08:45:18,828 - INFO - Running command: `/app/my-chatbot-backend/venv/bin/pip install --upgrade Flask Flask-Cors google-generativeai Pillow pyinstaller`
+2025-08-02 08:45:38,717 - INFO - Command finished successfully.
+2025-08-02 08:45:38,717 - INFO - Creating backend executable with PyInstaller...
+2025-08-02 08:45:38,717 - INFO - Running command: `/app/my-chatbot-backend/venv/bin/pyinstaller --onefile --noconsole --hidden-import=google.api_core.bidi app.py`
+2025-08-02 08:46:45,441 - INFO - Command finished successfully.
+2025-08-02 08:46:45,441 - INFO - ✅ Backend (app) created successfully.
+2025-08-02 08:46:45,498 - INFO - ✅ Frontend project கோப்புகள் வெற்றிகரமாக உருவாக்கப்பட்டன.
